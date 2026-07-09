@@ -1,0 +1,74 @@
+.cards{
+display: flex;
+justify-content: center;
+gap: 130px;
+}
+.card{
+    border: 3px solid gray;
+    width: 250px;
+    height: 400px;
+    border-radius: 15px;
+    background-color: wheat;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 1px 14px 100px 10px;
+}
+/* .card{
+    width: 250px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    padding: 20px;
+    text-align: center;
+    background-color: white;
+
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+} */
+ ul {
+    list-style-type: disc;
+    display: inline-block;
+    text-align: left;
+    padding-left: 20px;
+ }
+ /* .btn{ */
+    background-color: rgb(241, 207, 118);
+    border: 5px;
+    border-radius: 30px;
+    box-shadow: 10px 20px 100px black ;
+    cursor: pointer;
+    display: inline-block;
+    padding: 5px;
+ /* } */
+ .btn{
+    .btn {
+    background-color: #f1cf76; /* আপনার পছন্দ করা রঙ */
+    border: none;              /* ব্রাউজারের ডিফল্ট বর্ডার মুছে ফেলার জন্য */
+    padding: 12px 25px;        /* বাটনটিকে ওপরে-নিচে এবং ডানে-বামে বড় ও সুন্দর করার জন্য */
+    border-radius: 25px;       /* কোনাগুলো গোল করার জন্য */
+    color: #333;               /* লেখার রঙ একটু গাঢ় করার জন্য */
+    font-weight: bold;         /* লেখাটি মোটা করার জন্য */
+    cursor: pointer;
+    display: inline-block;
+    
+    /* সুন্দর ও হালকা একটি শ্যাডো */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2); 
+    
+    /* মাউস নিলে যেন সুন্দর অ্যানিমেশন হয় */
+    transition: all 0.3s ease; 
+}
+
+/* বোনাস ট্রিক: বাটনে মাউস নিলে একটু ভেসে উঠবে */
+.btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.3);
+}
+ }
+.standard-card{
+      border: 3px solid blue;
+    width: 270px;
+    height: 450px;
+    border-radius: 15px;
+    background-color: wheat;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 1px 14px 100px 10px;
+}
